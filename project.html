@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IRON VISION</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<script src="project.js"></script>
+<body>
+ <header>
+  <nav>
+    <div class="nav-left">🎬 Movie Rater</div>
+    <div class="nav-right">
+      <a href="#about" class="a" onmouseover="changeid(this)" onmouseout="cl(this)">Home</a>&nbsp;&nbsp;&nbsp;
+      <a href="#upload" class="a" onmouseover="changeid(this)" onmouseout="cl(this)">Upload Poster</a>&nbsp;&nbsp;&nbsp;
+      <a href="#drag" class="a" onmouseover="changeid(this)" onmouseout="cl(this)">Drag Drop and Review</a>&nbsp;&nbsp;&nbsp;
+      <a href="#feed" class="a" onmouseover="changeid(this)" onmouseout="cl(this)">Feedback Form</a>&nbsp;&nbsp;&nbsp;
+      <a href="#contact" class="a" onmouseover="changeid(this)" onmouseout="cl(this)">Contact</a>
+    </div>
+  </nav>
+  </header>
+  <section class="hero" id="home">
+    <video autoplay loop muted playsinline>
+      <source src="images\Marvel Studios’ Avengers： Endgame ｜ Special Look.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div>
+      <h2>Welcome to IRON VISION</h2>
+      <p>See and Review your favorite movies now!</p>
+      <button id="about">Explore Movies</button>
+    </div>
+  </section>
+  <br>
+ 
+  <div id="upload">
+    <h2>About Movies and WebSeries</h2>
+    <div class="movie" >
+      <img src="images\breaking-bad.jpg" alt="WebSeries 1" class="image1">
+      <h3>Breaking Bad</h3>
+      <p>
+        A chemistry teacher diagnosed with cancer starts making meth with a student to secure his family's future. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.8 </span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\game-of-thrones.jpg" alt="WebSeries 2" class="image1">
+      <h3>Game of Thrones</h3>
+      <p>
+        Nine noble families fight for control over Westeros while an ancient enemy returns. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.0</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\TheFamilyMan.jpg" alt="WebSeries 3" class="image1">
+      <h3>The Family Man</h3>
+      <p>
+        A working man from the National Investigation Agency tries to protect the nation from terrorism, but he also needs to keep his family safe from his secret job. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 8.9</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\the-walking-dead.jpg" alt="WebSeries 4" class="image1">
+      <h3>The Walking Dead</h3>
+      <p>
+        Sheriff Deputy Rick Grimes wakes up from a coma to learn the world is in ruins and must lead a group of survivors to stay alive. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 8.5</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\Severance.jpg" alt="WebSeries 5" class="image1">
+      <h3>Severance</h3>
+      <p>
+        Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.
+        <br><span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.9</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\daredevil.webp" alt="WebSeries 6" class="image1">
+      <h3>Daredevil</h3>
+      <p>
+        A blind lawyer by day, vigilante by night. Matt Murdock fights the crime of New York as Daredevil. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.8</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\lucifer.webp" alt="WebSeries 7" class="image1">
+      <h3>Lucifer</h3>
+      <p>
+        Lucifer Morningstar has decided he's had enough of being the dutiful servant in Hell and decides to spend some time on Earth to better understand humanity. He settles in Los Angeles - the City of Angels. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 7.9</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\Mirzapur.jpg" alt="WebSeries 7" class="image1">
+      <h3>Mirzapur</h3>
+      <p>
+        A shocking incident at a wedding procession ignites a series of events entangling the lives of two families in the lawless city of Mirzapur. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 6</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\kgf1.jpg" alt="Movie 1" class="image1">
+      <h3>KGF Chapter 1</h3>
+      <p>
+        In the 1970s, a gangster named Rocky goes undercover as a slave to assassinate the owner of a notorious gold mine known as the Kolar Gold Fields. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.6</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\kgf2.jpg" alt="Movie 2" class="image1">
+      <h3>KGF Chapter 2</h3>
+      <p>
+        In the blood-soaked Kolar Gold Fields, Rocky's name strikes fear into his foes, while the government sees him as a threat to law and order. Rocky must battle threats from all sides for unchallenged supremacy. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.6</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\infinitywar.webp" alt="Movie 3" class="image1">
+      <h3>Avengers: Infinity War</h3>
+      <p>
+        The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.9</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\avengers-endgame.jpg" alt="Movie 4" class="image1">
+      <h3>Avengers: Endgame</h3>
+      <p>
+        After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.9</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\Chhichhore.jpg" alt="Movie 5" class="image1">
+      <h3>Chhichhore</h3>
+      <p>
+        A tragic incident forces Anirudh, a middle-aged man, to take a trip down memory lane and reminisce his college days along with his friends, who were labelled as losers. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 9.0</span>
+      </p>
+    </div>
+    <div class="movie">
+      <img src="images\laxmii.jpg" alt="Movie 6" class="image1">
+      <h3>Laxmmi</h3>
+      <p>
+        Aasif visits his wife's parents' house and happens to go to a ground that is supposedly haunted. However, he is soon possessed by the spirit of a transgender who is out for revenge. <br>
+        <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 5.0</span>
+      </p>
+    </div>
+  <div class="movie">
+    <img src="images\3-idiots.jpg" alt="Movie 7" class="image1">
+    <h3>3 Idiots</h3>
+    <p>
+      Two friends are searching for their long lost companion. They revisit their college days and recall the memories of their friend who inspired them to think differently, even as the rest of the world called them "idiots". <br>
+      <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733;8.9</span>
+    </p>
+  </div>
+  <div class="movie">
+    <img src="images\bahubali.jpg" alt="Movie 8" class="image1">
+    <h3>Baahubali: The Beginning</h3>
+    <p>
+      A child from the Mahishmati kingdom is raised by tribal people and one day learns about his royal heritage, his father's bravery in battle and a mission to overthrow the incumbent ruler. <br>
+      <span style="color: gold; font-size: 20px;">IMDB Rating : &#9733; 8</span>
+    </p>
+  </div>
+  </div>
+  <br>
+  <h2 id="drag">Explore and Rate Your Favorite Movies</h2>
+  <a href="1.html">
+    <button style="
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;"
+      onmouseover="this.style.transform='scale(1.05)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)';"
+      onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='none';">
+      Review Page &rarr;
+    </button>
+  </a>
+  <br><br>
+  <section id="feed">
+  <h2 style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">Feedback Form</h2>
+  <div style="padding: 10px;margin: 10px; border: 2px solid #6c63ff; box-shadow: 0 0 15px rgba(108, 99, 255, 0.5);border-radius: 8px; width:350px;">
+    <p>Feel Free To Write A Review:</p>
+    <form id="reviewForm" style="padding-left: 20px;" onsubmit="clearForm(event)">
+      <label for="name">Name:</label><br>
+      <input class="text" style="margin-top: 5px;height: 22px;padding-left:5px;" type="text" id="name" required> <br><br>
+
+      <label for="email">Email Id:</label><br>
+      <input class="text" style="margin-top: 5px;height: 22px;padding-left:5px;" type="email" id="email" placeholder="abc@gmail.com" required> <br><br>
+    
+      <label for="comment">Enter Your Review:</label><br>
+      <textarea class="text" style="margin-top: 5px; margin-bottom: 3px;padding-left:5px;" id="comment" cols="39" rows="4" required></textarea> <br>
+    
+      <button
+        type="submit"
+        style="float: right; margin-right: 25px; border-radius: 8px; padding: 7px; background-color: #6c63ff; color: white;"
+      >
+        Submit
+      </button>
+    </form>
+    <br><br>
+  </div>
+  </section>
+    <section id="contact" style="font-family: 'Segoe UI', sans-serif; text-align: center;">
+  <h2 style="margin: 10px; padding: 10px;">Contact Us</h2>  
+  <p style="font-size: 16px; margin-bottom: 10px;">
+     Email: <a href="movierater.support@gmail.com" style="color: #00bcd4;">movierater.support@gmail.com</a>
+  </p>
+  <p style="font-size: 16px;">
+     Phone: <span style="color: #00bcd4;">+91-98765-43210</span>
+  </p>
+  <hr>
+  <footer>
+    <p>&copy; 2025 IRON VISION. All Rights Reserved.</p> 
+  </footer>
+</body>
+</html>

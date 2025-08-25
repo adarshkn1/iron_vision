@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<script src="project.js"></script>
+</head>
+<body style="background-color: #1a1a2e;">
+
+<center>
+    <h2 style="
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+  border-bottom: 2px solid #00bfff;
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 20px auto;
+  background-color: #273469;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+">
+  Drag Drop And Review
+</h2>
+</center>
+<table>
+  <tr>
+    <td class="label"><mark id="mark1"> GOAT🐐 </mark></td>
+    <td>
+      <div id="goat" class="dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </td>
+  </tr>
+  <tr>
+    <td class="label"><mark id="mark2">GOOD👍</mark></td>
+    <td>
+      <div id="good" class="dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </td>
+  </tr>
+  <tr>
+    <td class="label"><mark id="mark3"> AVG😐 </mark></td>
+    <td>
+      <div id="average" class="dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </td>
+  </tr>
+  <tr>  
+    <td class="label"><mark id="mark4"> BAD👎</mark></td>
+    <td>
+      <div id="bad" class="dropzone" ondrop="drop(event)" ondragover="allowDrop(event)"></div>
+    </td>
+  </tr>
+</table>
+<div id="poster-pool" class="container" ondrop="drop(event)" ondragover="allowDrop(event)">
+  <img src="images\BreakingBadTitle.jpg" id="img1" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\Game_of_Thrones-title.webp" id="img2" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\theFamilyMan-title.jpg" id="img3" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\The-Walking-Dead-title.jpg" id="img4" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\Severance-title.jpg" id="img5" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\daredevil-title.jpg" id="img6" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\lucifer-title.jpg" id="img7" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\kgf1-title.webp" id="img8" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\kgf2-title.jpeg" id="img9" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\Avengers-Inifinity-War-title.jpg" id="img10" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\endgame-title.jpg" id="img11" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\Chhichhore-title.png" id="img12" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\laxmii-title.jpg" id="img13" class="image" draggable="true" ondragstart="drag(event)">
+  <img src="images\3_idiots-title.jpeg" id="img14" class="image" draggable="true" ondragstart="drag(event)">
+</div>
+    
+</body>
+</html>
